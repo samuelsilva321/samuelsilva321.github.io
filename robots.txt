@@ -1,2 +1,5 @@
 User-agent: *
+Allow: /sprime-hub/
 Disallow: /
+
+Sitemap: https://samuelsilva321.github.io/sprime-hub/sitemap.xml
